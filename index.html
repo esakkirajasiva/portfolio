@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Esakki Raja Siva — Portfolio</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:ital,wght@0,300;0,400;1,300&family=Fraunces:ital,opsz,wght@0,9..144,300;1,9..144,200&display=swap" rel="stylesheet"/>
+</head>
+<body>
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+  <div class="noise"></div>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="nav-logo">ERS<span class="dot">.</span></div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Work</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-status"><span class="status-dot"></span>Available for work</div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-text">DEVELOPER</div>
+    <div class="hero-content">
+      <div class="hero-tag">Full Stack Developer &amp; UI Engineer</div>
+      <h1 class="hero-name">
+        <span class="line-reveal">Esakki</span>
+        <span class="line-reveal delay-1">Raja</span>
+        <span class="line-reveal delay-2 accent-name">Siva<span class="dot-lg">.</span></span>
+      </h1>
+      <p class="hero-sub line-reveal delay-3">
+        I craft digital experiences that merge<br/>
+        <em>elegant design</em> with <em>robust engineering.</em>
+      </p>
+      <div class="hero-cta line-reveal delay-4">
+        <a href="#projects" class="btn-primary">View My Work</a>
+        <a href="#contact" class="btn-ghost">Get In Touch</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><span class="stat-num">4+</span><span class="stat-label">Years Exp.</span></div>
+      <div class="stat"><span class="stat-num">20+</span><span class="stat-label">Projects</span></div>
+      <div class="stat"><span class="stat-num">15+</span><span class="stat-label">Clients</span></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about section" id="about">
+    <div class="section-label">/ 01 — About</div>
+    <div class="about-grid">
+      <div class="about-visual">
+        <div class="avatar-frame">
+          <div class="avatar-initials">ERS</div>
+          <div class="avatar-ring"></div>
+          <div class="avatar-tag">Chennai, IN</div>
+        </div>
+        <div class="about-card">
+          <span class="card-label">Currently</span>
+          <span class="card-value">Freelance Developer</span>
+        </div>
+      </div>
+      <div class="about-text">
+        <h2>Turning ideas into <em>memorable</em> products</h2>
+        <p>Hey! I'm <strong>Esakki Raja Siva</strong>, a passionate full-stack developer based in Chennai, India. I specialize in building scalable web applications with clean code and pixel-perfect interfaces.</p>
+        <p>My expertise spans the full stack — from architecting RESTful APIs to crafting responsive, animated UIs. I love solving complex problems and transforming business requirements into elegant technical solutions.</p>
+        <p>When I'm not coding, I explore emerging technologies in AI/ML, contribute to open-source, and experiment with creative design systems.</p>
+        <div class="about-highlights">
+          <div class="highlight"><div class="h-icon">🎓</div><div><strong>MASTER OF COMPUTER APPLICATION</strong><span>SNS COLLEGE OF TECHNOOGY</span></div></div>
+          <div class="highlight"><div class="h-icon">📍</div><div><strong>Based in</strong><span>COIMBATORE, Tamil Nadu, India</span></div></div>
+          <div class="highlight"><div class="h-icon">💼</div><div><strong>Available for</strong><span>Freelance &amp; Full-time</span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="projects section" id="projects">
+    <div class="section-label">/ 02 — Selected Work</div>
+    <h2 class="section-title">Projects that <em>matter</em></h2>
+    <div class="projects-grid">
+
+      <article class="project-card featured" data-index="01">
+        <div class="project-image p-img-1">
+          <div class="project-overlay">
+            <span class="p-tag">E-Commerce</span>
+            <span class="p-tag">React</span>
+            <span class="p-tag">Node.js</span>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="p-number">01</div>
+          <h3>ShopNova — E-Commerce Platform</h3>
+          <p>A full-featured online shopping platform with real-time inventory, AI-driven product recommendations, Razorpay payment gateway, and a blazing-fast storefront built with React and Node.js.</p>
+          <ul class="p-features">
+            <li>Multi-vendor marketplace support</li>
+            <li>Real-time order tracking dashboard</li>
+            <li>Advanced search with filters &amp; sorting</li>
+            <li>Mobile-first, PWA-enabled</li>
+          </ul>
+          <div class="p-stack">React · Node.js · MongoDB · Razorpay · Redis</div>
+          <div class="p-links">
+            <a href="#" class="p-link">Live Demo ↗</a>
+            <a href="#" class="p-link ghost">GitHub ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card" data-index="02">
+        <div class="project-image p-img-2">
+          <div class="project-overlay">
+            <span class="p-tag">Fashion</span>
+            <span class="p-tag">Next.js</span>
+            <span class="p-tag">Stripe</span>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="p-number">02</div>
+          <h3>LuxeWear — Fashion Store</h3>
+          <p>A premium fashion e-commerce store with 3D product previews, wishlist, size guide, and seamless Stripe checkout. Built with Next.js for SSR performance.</p>
+          <ul class="p-features">
+            <li>3D product preview &amp; zoom</li>
+            <li>Smart wishlist &amp; cart persistence</li>
+            <li>Stripe &amp; UPI payment integration</li>
+          </ul>
+          <div class="p-stack">Next.js · Tailwind · PostgreSQL · Stripe</div>
+          <div class="p-links">
+            <a href="#" class="p-link">Live Demo ↗</a>
+            <a href="#" class="p-link ghost">GitHub ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card" data-index="03">
+        <div class="project-image p-img-3">
+          <div class="project-overlay">
+            <span class="p-tag">Grocery</span>
+            <span class="p-tag">Vue.js</span>
+            <span class="p-tag">Firebase</span>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="p-number">03</div>
+          <h3>FreshCart — Grocery Delivery</h3>
+          <p>A hyperlocal grocery delivery app with live order tracking, scheduled delivery slots, and a vendor management admin panel powered by Firebase.</p>
+          <ul class="p-features">
+            <li>Real-time GPS order tracking</li>
+            <li>Scheduled &amp; express delivery</li>
+            <li>Admin analytics dashboard</li>
+          </ul>
+          <div class="p-stack">Vue.js · Firebase · Google Maps API · Node.js</div>
+          <div class="p-links">
+            <a href="#" class="p-link">Live Demo ↗</a>
+            <a href="#" class="p-link ghost">GitHub ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card" data-index="04">
+        <div class="project-image p-img-4">
+          <div class="project-overlay">
+            <span class="p-tag">Electronics</span>
+            <span class="p-tag">Django</span>
+            <span class="p-tag">React</span>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="p-number">04</div>
+          <h3>TechZone — Electronics Hub</h3>
+          <p>A comprehensive electronics e-commerce platform featuring product comparison, EMI calculator, warranty management, and a recommendation engine powered by Python ML.</p>
+          <ul class="p-features">
+            <li>ML-based recommendation engine</li>
+            <li>EMI &amp; loan calculator</li>
+            <li>Product comparison feature</li>
+          </ul>
+          <div class="p-stack">Django · React · PostgreSQL · scikit-learn</div>
+          <div class="p-links">
+            <a href="#" class="p-link">Live Demo ↗</a>
+            <a href="#" class="p-link ghost">GitHub ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card" data-index="05">
+        <div class="project-image p-img-5">
+          <div class="project-overlay">
+            <span class="p-tag">SaaS</span>
+            <span class="p-tag">React</span>
+            <span class="p-tag">AWS</span>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="p-number">05</div>
+          <h3>TaskFlow — Project Management</h3>
+          <p>A SaaS project management tool with Kanban boards, Gantt charts, team collaboration, real-time chat, and time tracking with invoice generation.</p>
+          <ul class="p-features">
+            <li>Drag-and-drop Kanban &amp; Gantt</li>
+            <li>Real-time team collaboration</li>
+            <li>Invoice &amp; time report generation</li>
+          </ul>
+          <div class="p-stack">React · Node.js · AWS · Socket.io · MySQL</div>
+          <div class="p-links">
+            <a href="#" class="p-link">Live Demo ↗</a>
+            <a href="#" class="p-link ghost">GitHub ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card" data-index="06">
+        <div class="project-image p-img-6">
+          <div class="project-overlay">
+            <span class="p-tag">Food</span>
+            <span class="p-tag">React Native</span>
+            <span class="p-tag">Express</span>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="p-number">06</div>
+          <h3>Bitezy — Food Ordering App</h3>
+          <p>A Swiggy-inspired food ordering app for Android &amp; iOS with restaurant discovery, smart filters, live delivery tracking, and loyalty rewards system.</p>
+          <ul class="p-features">
+            <li>Cross-platform iOS &amp; Android</li>
+            <li>Live delivery tracking map</li>
+            <li>Loyalty points &amp; coupons</li>
+          </ul>
+          <div class="p-stack">React Native · Express · MongoDB · Google Maps</div>
+          <div class="p-links">
+            <a href="#" class="p-link">Live Demo ↗</a>
+            <a href="#" class="p-link ghost">GitHub ↗</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="skills section" id="skills">
+    <div class="section-label">/ 03 — Expertise</div>
+    <h2 class="section-title">What I <em>do best</em></h2>
+    <div class="skills-grid">
+      <div class="skill-group">
+        <div class="sg-icon">⚡</div>
+        <h3>Frontend</h3>
+        <div class="skill-bars">
+          <div class="skill-bar"><span>React / Next.js</span><div class="bar"><div class="fill" style="--w:95%"></div></div></div>
+          <div class="skill-bar"><span>Vue.js</span><div class="bar"><div class="fill" style="--w:85%"></div></div></div>
+          <div class="skill-bar"><span>TypeScript</span><div class="bar"><div class="fill" style="--w:90%"></div></div></div>
+          <div class="skill-bar"><span>CSS / Tailwind</span><div class="bar"><div class="fill" style="--w:92%"></div></div></div>
+        </div>
+      </div>
+      <div class="skill-group">
+        <div class="sg-icon">🔧</div>
+        <h3>Backend</h3>
+        <div class="skill-bars">
+          <div class="skill-bar"><span>Node.js / Express</span><div class="bar"><div class="fill" style="--w:93%"></div></div></div>
+          <div class="skill-bar"><span>Python / Django</span><div class="bar"><div class="fill" style="--w:80%"></div></div></div>
+          <div class="skill-bar"><span>REST / GraphQL APIs</span><div class="bar"><div class="fill" style="--w:88%"></div></div></div>
+          <div class="skill-bar"><span>Firebase</span><div class="bar"><div class="fill" style="--w:82%"></div></div></div>
+        </div>
+      </div>
+      <div class="skill-group">
+        <div class="sg-icon">🗄️</div>
+        <h3>Database &amp; Cloud</h3>
+        <div class="skill-bars">
+          <div class="skill-bar"><span>MongoDB</span><div class="bar"><div class="fill" style="--w:90%"></div></div></div>
+          <div class="skill-bar"><span>PostgreSQL / MySQL</span><div class="bar"><div class="fill" style="--w:85%"></div></div></div>
+          <div class="skill-bar"><span>AWS / GCP</span><div class="bar"><div class="fill" style="--w:75%"></div></div></div>
+          <div class="skill-bar"><span>Docker / CI-CD</span><div class="bar"><div class="fill" style="--w:78%"></div></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact section" id="contact">
+    <div class="section-label">/ 04 — Contact</div>
+    <div class="contact-inner">
+      <h2>Let's build something <em>great</em> together</h2>
+      <p>Have a project in mind? I'd love to hear about it. Send me a message and let's make it happen.</p>
+      <div class="contact-links">
+        <a href="mailto:esakkirajasiva@gmail.com" class="contact-item">
+          <span class="ci-icon">✉</span>
+          <span>esakkirajasiva@gmail.com</span>
+        </a>
+        <a href="https://linkedin.com/in/esakkirajasiva" class="contact-item">
+          <span class="ci-icon">in</span>
+          <span>linkedin.com/in/esakkirajasiva</span>
+        </a>
+        <a href="https://github.com/esakkirajasiva" class="contact-item">
+          <span class="ci-icon">gh</span>
+          <span>github.com/esakkirajasiva</span>
+        </a>
+      </div>
+      <a href="mailto:esakkirajasiva@gmail.com" class="btn-primary large">Send a Message ↗</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-left">© 2025 Esakki Raja Siva. All rights reserved.</div>
+    <div class="footer-right">Designed &amp; Built by ERS</div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
